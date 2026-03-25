@@ -1,0 +1,102 @@
+{
+  "Bali, Indonesia": {
+    "hotels": ["The Legian Bali", "Four Seasons Resort Bali", "Viceroy Bali", "Alila Ubud", "W Bali"],
+    "activities": ["Ubud Monkey Forest", "Tegallalang Rice Terraces", "Tanah Lot Temple", "Uluwatu Temple", "Seminyak Beach", "Balinese Cooking Class", "Spa & Wellness", "Snorkeling"]
+  },
+  "New York City, USA": {
+    "hotels": ["The Plaza Hotel", "Ace Hotel NYC", "Pod 51", "The Standard", "Soho Grand"],
+    "activities": ["Statue of Liberty", "Central Park", "Times Square", "Empire State Building", "Broadway Show", "Brooklyn Bridge", "Museum of Modern Art", "High Line"]
+  },
+  "Swiss Alps, Switzerland": {
+    "hotels": ["Badrutt's Palace", "The Cambrian Adelboden", "Romantik Hotel Schweizerhof", "Kulm Hotel", "Victoria Hotel"],
+    "activities": ["Matterhorn Viewpoint", "Jungfraujoch", "Lake Lucerne Cruise", "Alpine Hiking Trail", "Cable Car Ride", "Swiss Chocolate Factory", "Skiing", "Grindelwald"]
+  },
+  "Paris, France": {
+    "hotels": ["Hotel des Grands Boulevards", "Le Marais Boutique", "Hotel Plaza Athenee", "Le Meurice", "Shangri-La Paris"],
+    "activities": ["Eiffel Tower", "Louvre Museum", "Notre-Dame Cathedral", "Seine River Cruise", "Montmartre", "Versailles Palace", "Arc de Triomphe", "Champs-Elysees"]
+  },
+  "Dubai, UAE": {
+    "hotels": ["Burj Al Arab", "Atlantis The Palm", "Armani Hotel Dubai", "Jumeirah Beach Hotel", "Ritz Carlton"],
+    "activities": ["Burj Khalifa", "Dubai Mall", "Palm Jumeirah", "Desert Safari", "Dubai Marina", "Gold Souk", "Dubai Fountain", "Ski Dubai"]
+  },
+  "Thailand": {
+    "hotels": ["Bangkok Hostel Central", "Chiang Mai Guesthouse", "Krabi Beach Resort", "Anantara Bangkok", "Four Seasons Chiang Mai"],
+    "activities": ["Grand Palace Bangkok", "Wat Pho", "Floating Markets", "Elephant Sanctuary", "Full Moon Party", "Thai Cooking Class", "Temple of Dawn", "Island Hopping"]
+  },
+  "Munich, Germany": {
+    "hotels": ["Bayerischer Hof", "Hotel Vier Jahreszeiten", "Wombat's City Hostel", "Mandarin Oriental", "Charles Hotel"],
+    "activities": ["Oktoberfest Tents", "Marienplatz", "Nymphenburg Palace", "English Garden", "BMW Museum", "Beer Garden Tour", "Dachau Memorial", "Residenz"]
+  },
+  "Sydney, Australia": {
+    "hotels": ["Park Hyatt Sydney", "QT Sydney", "Sydney Harbour YHA", "Shangri-La Sydney", "Ovolo Woolloomooloo"],
+    "activities": ["Sydney Opera House", "Bondi Beach", "Taronga Zoo", "Blue Mountains", "Harbour Bridge Climb", "Royal Botanic Gardens", "Manly Beach", "The Rocks"]
+  },
+  "Monaco": {
+    "hotels": ["Hotel de Paris", "Fairmont Monte Carlo", "Columbus Monte Carlo", "Metropole", "Hermitage"],
+    "activities": ["Monte Carlo Casino", "Prince's Palace", "Oceanographic Museum", "Formula 1 Circuit", "Larvotto Beach", "Yacht Harbor", "Japanese Garden", "Cathedral"]
+  },
+  "Aspen, Colorado": {
+    "hotels": ["The Little Nell", "Hotel Jerome", "Limelight Hotel", "St Regis Aspen", "W Aspen"],
+    "activities": ["Ski Aspen Mountain", "Snowmass Skiing", "Maroon Bells", "Aspen Highlands", "Downtown Aspen", "Hot Springs", "Snowmobile Tour", "Ice Castles"]
+  },
+  "Taj Mahal, India": {
+    "hotels": ["Oberoi Amarvilas", "ITC Mughal", "Taj Gateway", "Radisson Agra", "Courtyard Marriott"],
+    "activities": ["Taj Mahal Visit", "Agra Fort", "Fatehpur Sikri", "Local Bazaar", "Sunset at Taj", "Itmad-ud-Daulah", "Mehtab Bagh"]
+  },
+  "Tokyo, Japan": {
+    "hotels": ["Park Hyatt Tokyo", "Aman Tokyo", "Shinjuku Granbell", "Citadines Shinjuku", "Trunk Hotel"],
+    "activities": ["Senso-ji Temple", "Shibuya Crossing", "Tsukiji Market", "Meiji Shrine", "TeamLab Borderless", "Tokyo Tower", "Imperial Palace", "Sushi Class"]
+  },
+  "Rome, Italy": {
+    "hotels": ["Hotel Hassler", "The St. Regis Rome", "Generator Rome", "Hotel Artemide", "Rome Cavalieri"],
+    "activities": ["Colosseum", "Vatican Museums", "Trevi Fountain", "Roman Forum", "Spanish Steps", "Pantheon", "Trastevere Food Tour", "Sistine Chapel"]
+  },
+  "London, UK": {
+    "hotels": ["The Ritz", "Claridge's", "YHA London", "The Savoy", " citizenM Bankside"],
+    "activities": ["British Museum", "Tower of London", "Buckingham Palace", "Westminster Abbey", "Big Ben", "Hyde Park", "West End Show", "Camden Market"]
+  },
+  "Barcelona, Spain": {
+    "hotels": ["Hotel Arts Barcelona", "Casa Fuster", "Generator Barcelona", "W Barcelona", "El Palace"],
+    "activities": ["Sagrada Familia", "Park Guell", "La Rambla", "Gothic Quarter", "Barcelona Beach", "Casa Batllo", "Montserrat", "Tapas Tour"]
+  },
+  "Singapore": {
+    "hotels": ["Marina Bay Sands", "Raffles Hotel", "Hotel 1929", "Fullerton Bay", "Andaz Singapore"],
+    "activities": ["Gardens by the Bay", "Marina Bay Sands", "Sentosa Island", "Chinatown", "Hawker Centers", "Orchard Road", "Singapore Zoo", "Merlion Park"]
+  },
+  "Reykjavik, Iceland": {
+    "hotels": ["The Reykjavik Edition", "Hotel Borg", "Loft Hostel", "ION Adventure Hotel", "Canopy by Hilton"],
+    "activities": ["Northern Lights Tour", "Blue Lagoon", "Golden Circle", "Glacier Hike", "Reykjavik City Walk", "Whale Watching", "Geysir", "Thingvellir"]
+  },
+  "Amsterdam, Netherlands": {
+    "hotels": ["The Dylan", "Conscious Hotel", "Generator Amsterdam", "Pulitzer Amsterdam", "Hotel Twenty Seven"],
+    "activities": ["Van Gogh Museum", "Anne Frank House", "Canal Cruise", "Rijksmuseum", "Jordaan District", "Vondelpark", "Heineken Experience", "Bloemenmarkt"]
+  },
+  "Lisbon, Portugal": {
+    "hotels": ["Pestana Palace", "Lisbon Destination Hostel", "Altis Avenida", "The Lumiares", "Pousada de Lisboa"],
+    "activities": ["Belem Tower", "Jerónimos Monastery", "Alfama District", "Tram 28", "Sintra Day Trip", "Food Tour", "Praca do Comercio", "LX Factory"]
+  },
+  "Cairo, Egypt": {
+    "hotels": ["Four Seasons Cairo", "Marriott Mena House", "Cairo Hostel", "Sofitel Cairo", "St Regis Cairo"],
+    "activities": ["Great Pyramids", "Sphinx", "Egyptian Museum", "Khan el-Khalili", "Nile Cruise", "Al-Azhar Mosque", "Citadel", "Coptic Cairo"]
+  },
+  "Cape Town, South Africa": {
+    "hotels": ["One&Only Cape Town", "Cape Grace", "Generator Cape Town", "Table Bay Hotel", "Camps Bay Retreat"],
+    "activities": ["Table Mountain", "Robben Island", "Cape of Good Hope", "Wine Country Tour", "Penguin Beach", "V&A Waterfront", "Lion's Head Hike", "Camps Bay"]
+  },
+  "Switzerland": {
+    "hotels": ["Badrutt's Palace", "The Dolder Grand", "Baur au Lac", "Widder Hotel", "Swissotel"],
+    "activities": ["Matterhorn", "Jungfraujoch", "Lake Geneva", "Interlaken", "Lucerne", "Zermatt", "Bern Old Town"]
+  },
+  "Australia": {
+    "hotels": ["Park Hyatt Sydney", "QT Sydney", "Crown Towers Melbourne", "Emirates One&Only", "Silo Hotel"],
+    "activities": ["Sydney Opera House", "Great Barrier Reef", "Uluru", "Bondi Beach", "Melbourne Laneways", "Blue Mountains"]
+  },
+  "Germany": {
+    "hotels": ["Bayerischer Hof", "Adlon Kempinski", "Hotel Atlantic", "25hours", "Mandarin Oriental"],
+    "activities": ["Brandenburg Gate", "Neuschwanstein Castle", "Berlin Wall", "Cologne Cathedral", "Black Forest", "Beer Gardens"]
+  },
+  "Iceland": {
+    "hotels": ["The Reykjavik Edition", "ION Adventure Hotel", "Hotel Ranga", "Fosshotel Glacier", "Blue Lagoon Retreat"],
+    "activities": ["Northern Lights", "Blue Lagoon", "Golden Circle", "Glacier Hike", "Jokulsarlon", "Reykjavik", "Geysir", "Thingvellir"]
+  }
+}
